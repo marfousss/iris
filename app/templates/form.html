@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Классификация ирисов</title>
+</head>
+<body>
+    <h1>Определение вида ириса</h1>
+
+    {% if result %}
+        <h2>Результат: {{ result }}</h2>
+    {% endif %}
+
+    <form action="/predict" method="post">
+        <label>Длина чашелистика:</label>
+        <input type="number" step="0.01" name="sepal_length"><br>
+
+        <label>Ширина чашелистика:</label>
+        <input type="number" step="0.01" name="sepal_width"><br>
+
+        <label>Длина лепестка:</label>
+        <input type="number" step="0.01" name="petal_length"><br>
+
+        <label>Ширина лепестка:</label>
+        <input type="number" step="0.01" name="petal_width"><br><br>
+
+        <button type="submit">Отправить</button>
+    </form>
+</body>
+</html>
